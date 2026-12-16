@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelda. Eine freie App für die Menschen in deinen sozialen Netzwerken</title>
+<meta name="description" content="Kelda ist eine freie Desktop-App für Mac und Windows. Sie hält den Faden zu deinen Menschen und sagt dir, wann es reicht. Kelda wird gerade gebaut, einen Download gibt es noch nicht.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://valerie-4659.github.io/kelda/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kelda">
+<meta property="og:url" content="https://valerie-4659.github.io/kelda/">
+<meta property="og:title" content="Kelda. For the people, not the pressure.">
+<meta property="og:description" content="A free desktop app that holds the thread to your people on social networks and tells you when it is enough. Coming soon for Mac and Windows.">
+<meta property="og:image" content="https://valerie-4659.github.io/kelda/img/kelda-karte.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two friends made of wool at their windows on a winter night, holding one pink thread between them. Above them the word Kelda.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Ecircle%7Bfill:%23B3174E%7Dpath%7Bfill:none;stroke:%232A3C99%7D@media (prefers-color-scheme:dark)%7Bcircle%7Bfill:%23F286A6%7Dpath%7Bstroke:%2397A9F7%7D%7D%3C/style%3E%3Ccircle cx='19.5' cy='11' r='8.5'/%3E%3Cpath d='M19.5 29.5V55.5M19.5 45 46 17.5M30.5 34.5 48.5 55.5' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/seite.css">
+<noscript><style>.film-f{display:none}</style></noscript>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="f-val" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5"/></symbol>
+    <symbol id="f-gx" viewBox="0 0 16 16"><rect x="2" y="2" width="12" height="12"/></symbol>
+    <symbol id="f-gb" viewBox="0 0 16 16"><path d="M8 1.8 14.8 14H1.2Z"/></symbol>
+    <symbol id="i-ab" viewBox="0 0 20 20"><path d="M10 4v11.5M4.8 10.6 10 15.8l5.2-5.2"/></symbol>
+    <symbol id="i-laden" viewBox="0 0 20 20"><path d="M10 3v9.5M5.600 8.300 10 12.700l4.400-4.400M3.500 16.500h13"/></symbol>
+    <symbol id="i-neu" viewBox="0 0 20 20"><path d="M16.5 9a6.6 6.6 0 0 0-12-2.6M3.5 11a6.6 6.6 0 0 0 12 2.6"/><path d="M4 2.8v3.8h3.8M16 17.2v-3.8h-3.8"/></symbol>
+    <symbol id="i-los" viewBox="0 0 20 20"><path d="M6.5 4.2v11.6L16 10Z"/></symbol>
+    <symbol id="i-wenig" viewBox="0 0 20 20"><path d="M4 10h12"/></symbol>
+    <symbol id="i-ruhig" viewBox="0 0 20 20"><path d="M4 7.5h12M4 12.5h12"/></symbol>
+    <symbol id="i-alles" viewBox="0 0 20 20"><path d="M4 5h12M4 8.3h12M4 11.7h12M4 15h12"/></symbol>
+  </defs>
+</svg>
+
+<a class="sprung" href="#inhalt" data-t="sprung">Zum Inhalt</a>
+
+<header class="kopf rand">
+  <a class="marke" href="#" aria-label="Kelda" data-t-attr="aria-label:marke">
+    <svg viewBox="-3 -1 163 51" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(-10 1) scale(.774)"><circle stroke="none" cx="19.5" cy="11" r="8.5"/><path class="mk" d="M19.5 29.5V55.5M19.5 45 46 17.5M30.5 34.5 48.5 55.5"/></g><path d="M38 31H64A13 13 0 1 0 60.2 40.2M77 6V44M116 6V44M116 31A13 13 0 1 1 116 30.9M155 18V44M155 31A13 13 0 1 1 155 30.9"/></g></svg>
+  </a>
+  <div class="seg" role="radiogroup" aria-label="Sprache" id="sprache" data-t-attr="aria-label:sprache">
+    <button type="button" role="radio" aria-checked="true" data-wert="de" lang="de" aria-label="Deutsch">DE</button>
+    <button type="button" role="radio" aria-checked="false" data-wert="en" lang="en" aria-label="English" tabindex="-1">EN</button>
+  </div>
+</header>
+
+<main id="inhalt">
+
+  <!-- Auftakt -->
+  <section class="auftakt rand" aria-labelledby="h-auftakt">
+    <h1 id="h-auftakt" data-t="h1">In sozialen Netzwerken geht es um Menschen. Kelda hilft dir, bei ihnen zu bleiben.</h1>
+    <div class="auftakt-text">
+      <p class="lede" data-t="lede">Kelda hält den Faden für dich: wer dir geschrieben hat, wer stiller geworden ist, wer am Sonntag Geburtstag hat. Und sie sagt dir, wann es reicht. Eine freie App für Mac und Windows, für einen Account oder für mehrere.</p>
+      <div class="auftakt-tun">
+        <p class="stand" data-t="stand">Kelda wird gerade gebaut. Sobald sie fertig ist, steht der Download genau hier.</p>
+        <p class="wege">
+          <!-- DOWNLOAD: Sobald es eine Fassung gibt, aus jedem button ein <a class="kn voll" href="…"> machen und „Kommt bald“ streichen.
+               Dann auch den Satz darüber (data-t="stand") und die zweite Stelle am Ende der Seite anpassen. -->
+          <button type="button" class="kn bald" disabled><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-win">Für Windows</span> <span class="bald-t" data-t="bald">Kommt bald</span></button>
+          <button type="button" class="kn bald" disabled><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-mac">Für Mac</span> <span class="bald-t" data-t="bald">Kommt bald</span></button>
+        </p>
+        <p class="wege neben">
+          <a class="kn leise" href="https://github.com/valerie-4659/kelda" rel="noopener"><svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.550-.170.550-.380 0-.190-.010-.820-.010-1.490-2.010.370-2.530-.490-2.690-.940-.090-.230-.480-.940-.820-1.130-.280-.150-.680-.520-.010-.530.630-.010 1.080.580 1.230.820.720 1.210 1.870.870 2.330.660.070-.520.280-.870.510-1.070-1.780-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.2.820.640-.180 1.320-.270 2-.270s1.360.090 2 .270c1.530-1.040 2.2-.820 2.2-.820.440 1.1.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480 0 1.070-.010 1.930-.010 2.2 0 .210.150.460.550.380A8.010 8.010 0 0 0 16 8c0-4.420-3.580-8-8-8"/></svg><span data-t="folgen">Kelda auf GitHub</span></a>
+          <a class="kn leise" href="#menschen"><span data-t="ansehen">Erst ansehen</span><svg class="i" aria-hidden="true"><use href="#i-ab"/></svg></a>
+        </p>
+      </div>
+    </div>
+
+    <figure class="film-f">
+      <div class="film" id="film" data-zustand="bereit">
+        <video id="film-v" playsinline preload="none" controls poster="film/kelda-film.webp" src="film/kelda-film.mp4" aria-label="Film, 47 Sekunden, gesprochen auf Englisch: Eine Frau aus Wolle sitzt nachts am Telefon, immer mehr Fäden wickeln sich um sie. Dann bleibt ein einziger Faden, am anderen Ende winkt eine Freundin. Kelda zeigt ihr, wer geschrieben hat, wer stiller geworden ist und wer Geburtstag hat, und dass es reicht. Sie legt das Telefon weg und geht hinaus zu ihren Freundinnen in den Schnee." data-t-attr="aria-label:film-alt"></video>
+        <button type="button" class="kn hell film-kn" id="film-kn" hidden><svg class="i" aria-hidden="true"><use href="#i-los"/></svg><span id="film-kn-t" data-t="film-los">Film ansehen</span></button>
+      </div>
+      <figcaption id="film-cap"><span id="film-zeile" data-t="film-cap">47 Sekunden, mit Ton. Gesprochen auf Englisch, mit deutschen Untertiteln.</span></figcaption>
+    </figure>
+  </section>
+
+  <!-- Menschen -->
+  <section class="abschnitt rand" id="menschen" aria-labelledby="h-menschen">
+    <div class="zwei">
+      <h2 id="h-menschen" data-t="menschen-h">Wer dir wichtig ist, geht nicht unter.</h2>
+      <div class="prosa">
+        <p data-t="menschen-1">Für jeden Menschen webt Kelda ein eigenes Muster. So erkennst du ihn überall wieder. Die Farbe gehört dem Account, über den ihr euch kennt, und der Faden dazwischen ist das, worum es geht.</p>
+      </div>
+    </div>
+    <div class="kreis" id="kreis" role="group" aria-label="Beispiel: ein Kreis aus siebzehn Menschen, nach Account getrennt" data-t-attr="aria-label:kreis-label">
+      <div class="kreis-g" data-acc="val">
+        <p class="kreis-k"><svg class="f" aria-hidden="true"><use href="#f-val"/></svg><span data-t="acc-val">Valerie auf X</span></p>
+        <ul data-leute="mira:Mira nele:Nele cleo:Cleo juno:Juno tara:Tara jonas:Jonas sam:Sam rune:Rune maren:Maren ole:Ole"></ul>
+      </div>
+      <div class="kreis-g" data-acc="gx">
+        <p class="kreis-k"><svg class="f" aria-hidden="true"><use href="#f-gx"/></svg><span data-t="acc-gx">Enna auf X</span></p>
+        <ul data-leute="ilvy:Ilvy henrik:Henrik bo:Bo"></ul>
+      </div>
+      <div class="kreis-g" data-acc="gb">
+        <p class="kreis-k"><svg class="f" aria-hidden="true"><use href="#f-gb"/></svg><span data-t="acc-gb">Enna auf Bluesky</span></p>
+        <ul data-leute="lotte:Lotte fenja:Fenja kaja:Kaja arvid:Arvid"></ul>
+      </div>
+    </div>
+    <p class="kreis-hin" data-t="kreis-hin">Beispielmenschen und Beispielaccounts aus dem Entwurf.</p>
+
+    <div class="paar">
+      <div class="prosa">
+        <p class="gross" data-t="menschen-2">Kelda zeigt dir, wer dir antwortet und wer stiller geworden ist. Und ob das nur bei dir so ist.</p>
+        <p data-t="menschen-3">Du siehst auch, wie es zwischen euch steht: wer mehr gibt, wer mehr bekommt, wer dich weiterträgt. Für jeden Account getrennt, ohne Urteil.</p>
+      </div>
+      <figure>
+        <div class="bild">
+          <picture>
+            <source media="(prefers-color-scheme:dark)" srcset="img/menschen-dunkel.webp" data-b="img/menschen-dunkel.webp">
+            <img src="img/menschen-hell.webp" data-b="img/menschen-hell.webp" width="860" height="1080" loading="lazy" decoding="async" alt="Liste „Valerie auf X“ mit Jonas, Maren und Rune. Bei Jonas steht: „Jonas ist gerade überall ruhiger, nicht nur bei dir.“" data-t-attr="alt:alt-menschen">
+          </picture>
+        </div>
+        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Heute -->
+  <section class="abschnitt rand" id="heute" aria-labelledby="h-heute">
+    <div class="zwei">
+      <h2 id="h-heute" data-t="heute-h">Was heute zählt, in einem Satz.</h2>
+      <div class="prosa">
+        <p data-t="heute-1">Kelda beginnt den Tag mit einem Satz statt mit einer Liste. Darunter steht, was du als Nächstes tun kannst, mit einem Entwurf dafür. Der Rest kann warten.</p>
+        <p data-t="heute-2">Wie viel du siehst, stellst du selbst ein. An manchen Tagen reicht eine einzige Sache. An anderen willst du alles im Blick haben, mit Zahlen.</p>
+      </div>
+    </div>
+    <figure class="sicht">
+      <div class="sicht-kopf">
+        <div class="seg" role="radiogroup" aria-label="Wie viel du siehst" id="sicht" data-t-attr="aria-label:sicht">
+          <button type="button" role="radio" aria-checked="false" data-wert="wenig" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#i-wenig"/></svg><span data-t="s-wenig">Heute wenig</span></button>
+          <button type="button" role="radio" aria-checked="true" data-wert="ruhig"><svg class="i" aria-hidden="true"><use href="#i-ruhig"/></svg><span data-t="s-ruhig">Ruhig</span></button>
+          <button type="button" role="radio" aria-checked="false" data-wert="alles" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#i-alles"/></svg><span data-t="s-alles">Alles im Blick</span></button>
+        </div>
+        <p class="sicht-satz" id="sicht-satz" aria-live="polite" data-t="satz-ruhig">Das Wichtige führt, der Rest tritt zurück.</p>
+      </div>
+      <div class="bild breit" id="sicht-bilder">
+        <picture data-sicht="wenig" aria-hidden="true">
+          <source media="(max-width:700px) and (prefers-color-scheme:dark)" srcset="img/heute-wenig-n-dunkel.webp" data-b="img/heute-wenig-n-dunkel.webp">
+          <source media="(max-width:700px)" srcset="img/heute-wenig-n-hell.webp" data-b="img/heute-wenig-n-hell.webp">
+          <source media="(prefers-color-scheme:dark)" srcset="img/heute-wenig-w-dunkel.webp" data-b="img/heute-wenig-w-dunkel.webp">
+          <img src="img/heute-wenig-w-hell.webp" data-b="img/heute-wenig-w-hell.webp" loading="lazy" decoding="async" alt="Kelda in der Sicht „Heute wenig“: ein Satz, „Heute reicht das hier. Der Rest wartet, ohne zu zählen.“, und darunter eine einzige Sache." data-t-attr="alt:alt-wenig">
+        </picture>
+        <picture data-sicht="ruhig" class="da">
+          <source media="(max-width:700px) and (prefers-color-scheme:dark)" srcset="img/heute-ruhig-n-dunkel.webp" data-b="img/heute-ruhig-n-dunkel.webp">
+          <source media="(max-width:700px)" srcset="img/heute-ruhig-n-hell.webp" data-b="img/heute-ruhig-n-hell.webp">
+          <source media="(prefers-color-scheme:dark)" srcset="img/heute-ruhig-w-dunkel.webp" data-b="img/heute-ruhig-w-dunkel.webp">
+          <img src="img/heute-ruhig-w-hell.webp" data-b="img/heute-ruhig-w-hell.webp" loading="lazy" decoding="async" alt="Kelda in der Sicht „Ruhig“: oben ein Satz zum Tag, darunter eine Frage von Mira mit einem Antwortentwurf, daneben Einladungen und Termine." data-t-attr="alt:alt-ruhig">
+        </picture>
+        <picture data-sicht="alles" aria-hidden="true">
+          <source media="(max-width:700px) and (prefers-color-scheme:dark)" srcset="img/heute-alles-n-dunkel.webp" data-b="img/heute-alles-n-dunkel.webp">
+          <source media="(max-width:700px)" srcset="img/heute-alles-n-hell.webp" data-b="img/heute-alles-n-hell.webp">
+          <source media="(prefers-color-scheme:dark)" srcset="img/heute-alles-w-dunkel.webp" data-b="img/heute-alles-w-dunkel.webp">
+          <img src="img/heute-alles-w-hell.webp" data-b="img/heute-alles-w-hell.webp" loading="lazy" decoding="async" alt="Kelda in der Sicht „Alles im Blick“: dieselbe Seite, zusätzlich mit einer Kurve zur Frage „Reicht das so?“ und Zahlen." data-t-attr="alt:alt-alles">
+        </picture>
+      </div>
+      <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+    </figure>
+  </section>
+
+  <!-- Zu viel, zu wenig, oder reicht es -->
+  <section class="abschnitt rand" id="reicht" aria-labelledby="h-reicht">
+    <div class="zwei">
+      <h2 id="h-reicht" data-t="reicht-h">Zu viel, zu wenig, oder reicht es längst?</h2>
+      <div class="prosa">
+        <p data-t="reicht-1">Viele machen sich mit ihren Netzwerken mehr Stress als nötig. Kelda zeigt dir, wohin es geht, wenn du so weitermachst, und was sich ändert, wenn du weniger oder mehr machst. Und wenn es reicht, sagt sie das auch.</p>
+        <p data-t="reicht-2">Jedes Blatt beantwortet eine Frage und sagt dazu, woraus es gerechnet ist. Wenn du keine Zahlen sehen willst, siehst du keine.</p>
+      </div>
+    </div>
+    <div class="duo">
+      <figure>
+        <div class="bild">
+          <picture>
+            <source media="(prefers-color-scheme:dark)" srcset="img/wohin-dunkel.webp" data-b="img/wohin-dunkel.webp">
+            <img src="img/wohin-hell.webp" data-b="img/wohin-hell.webp" width="860" height="816" loading="lazy" decoding="async" alt="Ein Blatt mit der Frage „Wohin geht es?“: eine Linie über zwölf Wochen bis heute, von dort ein Fächer in die nächsten zwölf Wochen, mit der Wahl „Weniger“, „So weiter“ und „Mehr“." data-t-attr="alt:alt-wohin">
+          </picture>
+        </div>
+        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+      </figure>
+      <figure class="tiefer">
+        <div class="bild">
+          <picture>
+            <source media="(prefers-color-scheme:dark)" srcset="img/zahlen-dunkel.webp" data-b="img/zahlen-dunkel.webp">
+            <img src="img/zahlen-hell.webp" data-b="img/zahlen-hell.webp" width="860" height="914" loading="lazy" decoding="async" alt="Ein Blatt mit der Frage „Was kommt gut an?“: vierzehn Posts als Punkte, ein Band für den üblichen Bereich, eine Linie für den Median, darunter ein Satz dazu." data-t-attr="alt:alt-zahlen">
+          </picture>
+        </div>
+        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Schreiben und Posten -->
+  <section class="abschnitt rand" id="schreiben" aria-labelledby="h-schreiben">
+    <div class="zwei">
+      <h2 id="h-schreiben" data-t="schreiben-h">Schreiben in deiner Stimme. Posten, ohne dich zu wiederholen.</h2>
+      <div class="prosa">
+        <p data-t="schreiben-1">Kelda schlägt Entwürfe in der Stimme des jeweiligen Accounts vor, gibt Rat wie „schreib ihr direkter“ und übersetzt. Dafür nimmst du einen KI-Dienst deiner Wahl mit deinem eigenen Schlüssel. Die Kosten entstehen dort. Ohne KI geht Kelda auch.</p>
+        <p data-t="schreiben-2">Ein Bild geht gleichzeitig an mehrere Netzwerke und Accounts, für jedes angepasst. Kelda weiß, was wo schon war.</p>
+      </div>
+    </div>
+    <div class="drei">
+      <figure>
+        <div class="bild">
+          <picture>
+            <source media="(prefers-color-scheme:dark)" srcset="img/schreiben-dunkel.webp" data-b="img/schreiben-dunkel.webp">
+            <img src="img/schreiben-hell.webp" data-b="img/schreiben-hell.webp" width="860" height="1004" loading="lazy" decoding="async" alt="Ein Text zu einem Bild, „Regen ist nur ein Grund für die roten Stiefel.“, darunter „Schreiben lassen“, „Kürzer“, „Länger“, „Wärmer“, „Übersetzen“." data-t-attr="alt:alt-schreiben">
+          </picture>
+        </div>
+        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+      </figure>
+      <figure class="tiefer">
+        <div class="bild">
+          <picture>
+            <source media="(prefers-color-scheme:dark)" srcset="img/ziele-dunkel.webp" data-b="img/ziele-dunkel.webp">
+            <img src="img/ziele-hell.webp" data-b="img/ziele-hell.webp" width="860" height="994" loading="lazy" decoding="async" alt="Fünf Ziele für einen Post: Valerie auf X, Valerie auf Patreon, Enna auf X, Enna auf Bluesky und Enna auf Instagram. Darunter der Knopf „Auf 5 Zielen posten“." data-t-attr="alt:alt-ziele">
+          </picture>
+        </div>
+        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+      </figure>
+      <div class="netze">
+        <p data-t="netze-1">Geplant sind:</p>
+        <ul>
+          <li>X</li><li>Bluesky</li><li>Threads</li><li>Instagram</li><li>Facebook</li><li>TikTok</li><li>LinkedIn</li><li>DeviantArt</li><li>CivitAI</li><li>Patreon</li>
+        </ul>
+        <p data-t="netze-2">Nicht alle gleich tief. Wo Kelda nicht selbst senden kann, legt sie alles bereit und du sendest.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plan -->
+  <section class="abschnitt rand" id="plan" aria-labelledby="h-plan">
+    <div class="zwei">
+      <h2 id="h-plan" data-t="plan-h">Der Tag als Webstuhl.</h2>
+      <div class="prosa">
+        <p data-t="plan-1">Im Plan hat jeder Account seine Bahn. Gewebt ist, was schon vorbei ist. Was noch kommt, hängt an offenen Fäden. Kelda sendet nie verspätet von selbst und nie doppelt.</p>
+      </div>
+    </div>
+    <figure>
+      <div class="bild breit plan">
+        <picture>
+          <source media="(max-width:700px) and (prefers-color-scheme:dark)" srcset="img/plan-n-dunkel.webp" data-b="img/plan-n-dunkel.webp">
+          <source media="(max-width:700px)" srcset="img/plan-n-hell.webp" data-b="img/plan-n-hell.webp">
+          <source media="(prefers-color-scheme:dark)" srcset="img/plan-w-dunkel.webp" data-b="img/plan-w-dunkel.webp">
+          <img src="img/plan-w-hell.webp" data-b="img/plan-w-hell.webp" loading="lazy" decoding="async" alt="Der Plan für einen Tag: untereinander eine Bahn je Account, von Valerie auf X bis Enna auf Facebook. Bei Valerie auf X ist für 19 Uhr ein Post geplant." data-t-attr="alt:alt-plan">
+        </picture>
+      </div>
+      <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+    </figure>
+  </section>
+
+  <!-- Was Kelda nie tut, und der Schluss -->
+  <section class="abschnitt rand" id="nie" aria-labelledby="h-nie">
+    <div class="zwei">
+      <h2 id="h-nie" data-t="nie-h">Was Kelda nie tut.</h2>
+      <div>
+        <ul class="nie">
+          <li data-t="nie-1">Von selbst folgen oder entfolgen.</li>
+          <li data-t="nie-2">Etwas senden, das du nicht freigegeben hast.</li>
+          <li data-t="nie-3">Ungefragt den Inhalt deiner Nachrichten lesen.</li>
+          <li data-t="nie-4">Behaupten, jemand sei online.</li>
+        </ul>
+        <p class="nie-daten" data-t="nie-daten">Deine Daten liegen auf deinem Rechner, in einem Ordner deiner Wahl.</p>
+      </div>
+    </div>
+
+    <div class="schluss">
+      <img class="val-bild" src="img/valerie.webp" width="360" height="339" loading="lazy" decoding="async" alt="Valerie, gezeichnet: rotes Haar, runde Brille, roter Kragen" data-t-attr="alt:alt-valerie">
+      <div>
+        <p class="schluss-gross" data-t="schluss-h">Kelda ist frei. Kein Abo.</p>
+        <p data-t="schluss-1">Geplant sind fünf Sprachen: Deutsch, Englisch, Französisch, Italienisch und Spanisch. Kelda ist von Valerie, wie die Schwester-App <a href="https://valerie-4659.github.io/octarine/" rel="noopener">Octarine</a>.</p>
+        <p data-t="schluss-2">Noch wird gebaut. Sobald Kelda fertig ist, kannst du sie hier laden.</p>
+        <p class="wege">
+          <!-- DOWNLOAD: zweite Stelle, siehe oben. -->
+          <button type="button" class="kn bald" disabled><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-win">Für Windows</span> <span class="bald-t" data-t="bald">Kommt bald</span></button>
+          <button type="button" class="kn bald" disabled><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-mac">Für Mac</span> <span class="bald-t" data-t="bald">Kommt bald</span></button>
+        </p>
+        <p class="wege neben">
+          <a class="kn leise" href="https://github.com/valerie-4659/kelda" rel="noopener"><svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.550-.170.550-.380 0-.190-.010-.820-.010-1.490-2.010.370-2.530-.490-2.690-.940-.090-.230-.480-.940-.820-1.130-.280-.150-.680-.520-.010-.530.630-.010 1.080.580 1.230.820.720 1.210 1.870.870 2.330.660.070-.520.280-.870.510-1.070-1.780-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.2.820.640-.180 1.320-.270 2-.270s1.360.090 2 .270c1.530-1.040 2.2-.820 2.2-.820.440 1.1.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480 0 1.070-.010 1.930-.010 2.2 0 .210.150.460.550.380A8.010 8.010 0 0 0 16 8c0-4.420-3.580-8-8-8"/></svg><span data-t="folgen">Kelda auf GitHub</span></a>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss rand">
+  <p data-t="fuss-1">Alle Bilder der Oberfläche zeigen einen Entwurf mit Beispieldaten. Die fertige App kann anders aussehen.</p>
+  <p class="fuss-links"><a href="https://github.com/valerie-4659" rel="noopener">GitHub</a><a href="https://valerie-4659.github.io/octarine/" rel="noopener">Octarine</a></p>
+</footer>
+
+<script src="js/seite.js"></script>
+</body>
+</html>
