@@ -1,0 +1,12 @@
+{
+  "client_id": "https://valerie-4659.github.io/kelda/oauth/bluesky-client-metadata.json",
+  "client_name": "Kelda",
+  "client_uri": "https://valerie-4659.github.io/kelda/",
+  "application_type": "native",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "redirect_uris": ["io.github.valerie-4659:/callback"],
+  "scope": "atproto transition:generic transition:chat.bsky",
+  "token_endpoint_auth_method": "none",
+  "dpop_bound_access_tokens": true
+}
