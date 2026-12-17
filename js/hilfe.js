@@ -12,7 +12,18 @@ function setze(s,vonHand){
   B.forEach(function(b){var an=b.getAttribute('data-wert')===s;b.setAttribute('aria-checked',an);b.tabIndex=an?0:-1});
   if(ziel&&D.getElementById(ziel)){try{history.replaceState(null,'','#'+ziel)}catch(e){}D.getElementById(ziel).scrollIntoView()}
   if(vonHand)merke(s);
+  markiere();
 }
+/* In der Seitenleiste steht, welcher Abschnitt gerade oben ist. Ganz unten ist es der letzte, auch wenn er kurz ist. */
+function markiere(){
+  var L=Array.prototype.slice.call(D.querySelectorAll('[data-sprache='+root.lang+'] .inhalt-v a')),da=L[0];
+  L.forEach(function(a){var e=D.getElementById(a.hash.slice(1));if(e&&e.getBoundingClientRect().top<=innerHeight*.3)da=a});
+  if(innerHeight+scrollY>=root.scrollHeight-4)da=L[L.length-1];
+  L.forEach(function(a){if(a===da)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+}
+var wartet=false;
+function bald(){if(!wartet){wartet=true;requestAnimationFrame(function(){wartet=false;markiere()})}}
+addEventListener('scroll',bald,{passive:true});addEventListener('resize',bald);
 B.forEach(function(b,i){
   b.addEventListener('click',function(){setze(b.getAttribute('data-wert'),true)});
   b.addEventListener('keydown',function(e){if(/^Arrow/.test(e.key)){e.preventDefault();var n=B[(i+1)%B.length];n.focus();setze(n.getAttribute('data-wert'),true)}});
