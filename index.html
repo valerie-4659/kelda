@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kelda. Eine freie App für die Menschen in deinen sozialen Netzwerken</title>
-<meta name="description" content="Kelda ist eine freie Desktop-App für Mac und Windows. Sie hält den Faden zu deinen Menschen und sagt dir, wann es reicht. Kelda wird gerade gebaut, einen Download gibt es noch nicht.">
+<meta name="description" content="Kelda ist eine freie Desktop-App für Mac und Windows. Sie hält den Faden zu deinen Menschen und sagt dir, wann es reicht. Jetzt als Beta zum Laden.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://valerie-4659.github.io/kelda/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kelda">
 <meta property="og:url" content="https://valerie-4659.github.io/kelda/">
 <meta property="og:title" content="Kelda. For the people, not the pressure.">
-<meta property="og:description" content="A free desktop app that holds the thread to your people on social networks and tells you when it is enough. Coming soon for Mac and Windows.">
+<meta property="og:description" content="A free desktop app that holds the thread to your people on social networks and tells you when it is enough. Free beta for Mac and Windows.">
 <meta property="og:image" content="https://valerie-4659.github.io/kelda/img/kelda-karte.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,9 +45,12 @@
   <a class="marke" href="#" aria-label="Kelda" data-t-attr="aria-label:marke">
     <svg viewBox="-3 -1 163 51" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(-10 1) scale(.774)"><circle stroke="none" cx="19.5" cy="11" r="8.5"/><path class="mk" d="M19.5 29.5V55.5M19.5 45 46 17.5M30.5 34.5 48.5 55.5"/></g><path d="M38 31H64A13 13 0 1 0 60.2 40.2M77 6V44M116 6V44M116 31A13 13 0 1 1 116 30.9M155 18V44M155 31A13 13 0 1 1 155 30.9"/></g></svg>
   </a>
-  <div class="seg" role="radiogroup" aria-label="Sprache" id="sprache" data-t-attr="aria-label:sprache">
-    <button type="button" role="radio" aria-checked="true" data-wert="de" lang="de" aria-label="Deutsch">DE</button>
-    <button type="button" role="radio" aria-checked="false" data-wert="en" lang="en" aria-label="English" tabindex="-1">EN</button>
+  <div class="kopf-r">
+    <nav class="kopf-n"><a href="anleitung.html" data-t="nav-anl">Anleitung</a><a href="installieren.html" data-t="nav-inst">Installieren</a></nav>
+    <div class="seg" role="radiogroup" aria-label="Sprache" id="sprache" data-t-attr="aria-label:sprache">
+      <button type="button" role="radio" aria-checked="true" data-wert="de" lang="de" aria-label="Deutsch">DE</button>
+      <button type="button" role="radio" aria-checked="false" data-wert="en" lang="en" aria-label="English" tabindex="-1">EN</button>
+    </div>
   </div>
 </header>
 
@@ -59,12 +62,11 @@
     <div class="auftakt-text">
       <p class="lede" data-t="lede">Kelda hält den Faden für dich: wer dir geschrieben hat, wer stiller geworden ist, wer am Sonntag Geburtstag hat. Und sie sagt dir, wann es reicht. Eine freie App für Mac und Windows, für einen Account oder für mehrere.</p>
       <div class="auftakt-tun">
-        <p class="stand" data-t="stand">Kelda wird gerade gebaut. Sobald sie fertig ist, steht der Download genau hier.</p>
+        <p class="stand" data-t="stand">Kelda 0.5 Beta ist da. Beim ersten Öffnen warnen beide Systeme, <a href="installieren.html">hier steht, wie es trotzdem geht</a>.</p>
         <p class="wege">
-          <!-- DOWNLOAD: Sobald es eine Fassung gibt, aus jedem button ein <a class="kn voll" href="…"> machen und „Kommt bald“ streichen.
-               Dann auch den Satz darüber (data-t="stand") und die zweite Stelle am Ende der Seite anpassen. -->
-          <button type="button" class="kn bald" disabled><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-win">Für Windows</span> <span class="bald-t" data-t="bald">Kommt bald</span></button>
-          <button type="button" class="kn bald" disabled><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-mac">Für Mac</span> <span class="bald-t" data-t="bald">Kommt bald</span></button>
+          <!-- DOWNLOAD: bei jeder neuen Fassung die Adresse hier, unten am Ende der Seite und in design/seiten-werkzeug/hilfe.cjs anpassen. -->
+          <a class="kn voll" href="https://github.com/valerie-4659/kelda/releases/download/v0.5.0/Kelda-Setup-0.5.0.exe"><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-win">Für Windows</span></a>
+          <a class="kn voll" href="https://github.com/valerie-4659/kelda/releases/download/v0.5.0/Kelda-0.5.0.dmg"><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-mac">Für Mac</span></a>
         </p>
         <p class="wege neben">
           <a class="kn leise" href="https://github.com/valerie-4659/kelda" rel="noopener"><svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.550-.170.550-.380 0-.190-.010-.820-.010-1.490-2.010.370-2.530-.490-2.690-.940-.090-.230-.480-.940-.820-1.130-.280-.150-.680-.520-.010-.530.630-.010 1.080.580 1.230.820.720 1.210 1.870.870 2.330.660.070-.520.280-.870.510-1.070-1.780-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.2.820.640-.180 1.320-.270 2-.270s1.360.090 2 .270c1.530-1.040 2.2-.820 2.2-.820.440 1.1.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480 0 1.070-.010 1.930-.010 2.2 0 .210.150.460.550.380A8.010 8.010 0 0 0 16 8c0-4.420-3.580-8-8-8"/></svg><span data-t="folgen">Kelda auf GitHub</span></a>
@@ -104,7 +106,7 @@
         <ul data-leute="lotte:Lotte fenja:Fenja kaja:Kaja arvid:Arvid"></ul>
       </div>
     </div>
-    <p class="kreis-hin" data-t="kreis-hin">Beispielmenschen und Beispielaccounts aus dem Entwurf.</p>
+    <p class="kreis-hin" data-t="kreis-hin">Beispielmenschen und Beispielaccounts.</p>
 
     <div class="paar">
       <div class="prosa">
@@ -118,7 +120,7 @@
             <img src="img/menschen-hell.webp" data-b="img/menschen-hell.webp" width="860" height="1080" loading="lazy" decoding="async" alt="Liste „Valerie auf X“ mit Jonas, Maren und Rune. Bei Jonas steht: „Jonas ist gerade überall ruhiger, nicht nur bei dir.“" data-t-attr="alt:alt-menschen">
           </picture>
         </div>
-        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+        <figcaption data-t="cap">Beispieldaten.</figcaption>
       </figure>
     </div>
   </section>
@@ -161,7 +163,7 @@
           <img src="img/heute-alles-w-hell.webp" data-b="img/heute-alles-w-hell.webp" loading="lazy" decoding="async" alt="Kelda in der Sicht „Alles im Blick“: dieselbe Seite, zusätzlich mit einer Kurve zur Frage „Reicht das so?“ und Zahlen." data-t-attr="alt:alt-alles">
         </picture>
       </div>
-      <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+      <figcaption data-t="cap">Beispieldaten.</figcaption>
     </figure>
   </section>
 
@@ -182,7 +184,7 @@
             <img src="img/wohin-hell.webp" data-b="img/wohin-hell.webp" width="860" height="816" loading="lazy" decoding="async" alt="Ein Blatt mit der Frage „Wohin geht es?“: eine Linie über zwölf Wochen bis heute, von dort ein Fächer in die nächsten zwölf Wochen, mit der Wahl „Weniger“, „So weiter“ und „Mehr“." data-t-attr="alt:alt-wohin">
           </picture>
         </div>
-        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+        <figcaption data-t="cap">Beispieldaten.</figcaption>
       </figure>
       <figure class="tiefer">
         <div class="bild">
@@ -191,7 +193,7 @@
             <img src="img/zahlen-hell.webp" data-b="img/zahlen-hell.webp" width="860" height="914" loading="lazy" decoding="async" alt="Ein Blatt mit der Frage „Was kommt gut an?“: vierzehn Posts als Punkte, ein Band für den üblichen Bereich, eine Linie für den Median, darunter ein Satz dazu." data-t-attr="alt:alt-zahlen">
           </picture>
         </div>
-        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+        <figcaption data-t="cap">Beispieldaten.</figcaption>
       </figure>
     </div>
   </section>
@@ -213,7 +215,7 @@
             <img src="img/schreiben-hell.webp" data-b="img/schreiben-hell.webp" width="860" height="1004" loading="lazy" decoding="async" alt="Ein Text zu einem Bild, „Regen ist nur ein Grund für die roten Stiefel.“, darunter „Schreiben lassen“, „Kürzer“, „Länger“, „Wärmer“, „Übersetzen“." data-t-attr="alt:alt-schreiben">
           </picture>
         </div>
-        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+        <figcaption data-t="cap">Beispieldaten.</figcaption>
       </figure>
       <figure class="tiefer">
         <div class="bild">
@@ -222,10 +224,10 @@
             <img src="img/ziele-hell.webp" data-b="img/ziele-hell.webp" width="860" height="994" loading="lazy" decoding="async" alt="Fünf Ziele für einen Post: Valerie auf X, Valerie auf Patreon, Enna auf X, Enna auf Bluesky und Enna auf Instagram. Darunter der Knopf „Auf 5 Zielen posten“." data-t-attr="alt:alt-ziele">
           </picture>
         </div>
-        <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+        <figcaption data-t="cap">Beispieldaten.</figcaption>
       </figure>
       <div class="netze">
-        <p data-t="netze-1">Geplant sind:</p>
+        <p data-t="netze-1">Dabei sind:</p>
         <ul>
           <li>X</li><li>Bluesky</li><li>Threads</li><li>Instagram</li><li>Facebook</li><li>TikTok</li><li>LinkedIn</li><li>DeviantArt</li><li>CivitAI</li><li>Patreon</li>
         </ul>
@@ -251,7 +253,7 @@
           <img src="img/plan-w-hell.webp" data-b="img/plan-w-hell.webp" loading="lazy" decoding="async" alt="Der Plan für einen Tag: untereinander eine Bahn je Account, von Valerie auf X bis Enna auf Facebook. Bei Valerie auf X ist für 19 Uhr ein Post geplant." data-t-attr="alt:alt-plan">
         </picture>
       </div>
-      <figcaption data-t="cap">Entwurf mit Beispieldaten.</figcaption>
+      <figcaption data-t="cap">Beispieldaten.</figcaption>
     </figure>
   </section>
 
@@ -274,12 +276,12 @@
       <img class="val-bild" src="img/valerie.webp" width="360" height="339" loading="lazy" decoding="async" alt="Valerie, gezeichnet: rotes Haar, runde Brille, roter Kragen" data-t-attr="alt:alt-valerie">
       <div>
         <p class="schluss-gross" data-t="schluss-h">Kelda ist frei. Kein Abo.</p>
-        <p data-t="schluss-1">Geplant sind fünf Sprachen: Deutsch, Englisch, Französisch, Italienisch und Spanisch. Kelda ist von Valerie, wie die Schwester-App <a href="https://valerie-4659.github.io/octarine/" rel="noopener">Octarine</a>.</p>
-        <p data-t="schluss-2">Noch wird gebaut. Sobald Kelda fertig ist, kannst du sie hier laden.</p>
+        <p data-t="schluss-1">Kelda spricht fünf Sprachen: Deutsch, Englisch, Französisch, Italienisch und Spanisch. Kelda ist von Valerie, wie die Schwester-App <a href="https://valerie-4659.github.io/octarine/" rel="noopener">Octarine</a>.</p>
+        <p data-t="schluss-2">Das ist eine Beta: Es wird noch gebaut, und manches hakt. In der <a href="anleitung.html">Anleitung</a> steht, wie Kelda geht und was noch fehlt.</p>
         <p class="wege">
           <!-- DOWNLOAD: zweite Stelle, siehe oben. -->
-          <button type="button" class="kn bald" disabled><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-win">Für Windows</span> <span class="bald-t" data-t="bald">Kommt bald</span></button>
-          <button type="button" class="kn bald" disabled><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-mac">Für Mac</span> <span class="bald-t" data-t="bald">Kommt bald</span></button>
+          <a class="kn voll" href="https://github.com/valerie-4659/kelda/releases/download/v0.5.0/Kelda-Setup-0.5.0.exe"><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-win">Für Windows</span></a>
+          <a class="kn voll" href="https://github.com/valerie-4659/kelda/releases/download/v0.5.0/Kelda-0.5.0.dmg"><svg class="i" aria-hidden="true"><use href="#i-laden"/></svg><span data-t="lade-mac">Für Mac</span></a>
         </p>
         <p class="wege neben">
           <a class="kn leise" href="https://github.com/valerie-4659/kelda" rel="noopener"><svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.550-.170.550-.380 0-.190-.010-.820-.010-1.490-2.010.370-2.530-.490-2.690-.940-.090-.230-.480-.940-.820-1.130-.280-.150-.680-.520-.010-.530.630-.010 1.080.580 1.230.820.720 1.210 1.870.870 2.330.660.070-.520.280-.870.510-1.070-1.780-.2-3.640-.890-3.640-3.950 0-.870.310-1.590.820-2.150-.080-.2-.360-1.020.080-2.120 0 0 .670-.210 2.2.820.640-.180 1.320-.270 2-.270s1.360.090 2 .270c1.530-1.040 2.2-.820 2.2-.820.440 1.1.160 1.920.080 2.120.510.560.820 1.270.820 2.150 0 3.070-1.870 3.750-3.650 3.950.290.250.540.730.540 1.480 0 1.070-.010 1.930-.010 2.2 0 .210.150.460.550.380A8.010 8.010 0 0 0 16 8c0-4.420-3.580-8-8-8"/></svg><span data-t="folgen">Kelda auf GitHub</span></a>
@@ -290,7 +292,7 @@
 </main>
 
 <footer class="fuss rand">
-  <p data-t="fuss-1">Alle Bilder der Oberfläche zeigen einen Entwurf mit Beispieldaten. Die fertige App kann anders aussehen.</p>
+  <p data-t="fuss-1">Alle Bilder der Oberfläche zeigen Beispieldaten.</p>
   <p class="fuss-links"><a href="https://github.com/valerie-4659" rel="noopener">GitHub</a><a href="https://valerie-4659.github.io/octarine/" rel="noopener">Octarine</a></p>
 </footer>
 

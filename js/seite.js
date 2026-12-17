@@ -9,12 +9,13 @@ function still(){return window.matchMedia&&matchMedia('(prefers-reduced-motion:r
 /* ---------- Sprache ---------- */
 var EN={
   titel:'Kelda. A free app for the people in your social networks',
-  beschreibung:'Kelda is a free desktop app for Mac and Windows. It holds the thread to your people and tells you when it is enough. Kelda is being built right now, there is no download yet.',
+  beschreibung:'Kelda is a free desktop app for Mac and Windows. It holds the thread to your people and tells you when it is enough. Now available as a beta.',
   sprung:'Skip to content', marke:'Kelda', sprache:'Language', sicht:'How much you see',
   h1:'Social networks are about people. Kelda helps you stay close to them.',
   lede:'Kelda holds the thread for you: who wrote to you, who has gone quiet, whose birthday is on Sunday. And it tells you when it is enough. A free app for Mac and Windows, for one account or for several.',
-  stand:'Kelda is being built right now. As soon as it is ready, the download will be right here.',
-  folgen:'Kelda on GitHub', ansehen:'Have a look first', 'lade-win':'For Windows', 'lade-mac':'For Mac', bald:'Coming soon',
+  stand:'Kelda 0.5 Beta is here. Both systems warn you the first time you open it, <a href="installieren.html">here is how to open it anyway</a>.',
+  'nav-anl':'Guide', 'nav-inst':'Install',
+  folgen:'Kelda on GitHub', ansehen:'Have a look first', 'lade-win':'For Windows', 'lade-mac':'For Mac',
   'film-los':'Watch the film', 'film-neu':'Watch again',
   'film-alt':'Film, 47 seconds: at night a woman made of wool sits with her phone while more and more threads wind around her. Then a single thread remains, and at the other end a friend waves. Kelda shows her who wrote, who has gone quiet and whose birthday it is, and that it is enough. She puts the phone down and goes out to her friends in the snow.',
   'film-cap':'47 seconds, with sound.',
@@ -25,7 +26,7 @@ var EN={
   'satz-wenig':'Just one thing, and a heart is enough for it.',
   'satz-ruhig':'What matters leads, the rest steps back.',
   'satz-alles':'Everything at once, with numbers.',
-  cap:'Design draft with sample data.',
+  cap:'Sample data.',
   'alt-wenig':'Kelda in the view “Little today”: one sentence, “Today this is enough. The rest waits without counting.”, and a single thing below it.',
   'alt-ruhig':'Kelda in the view “Calm”: a sentence about the day at the top, below it a question from Mira with a draft reply, next to it invitations and dates.',
   'alt-alles':'Kelda in the view “Everything in view”: the same page, now also with a curve answering “Is this enough?” and numbers.',
@@ -33,7 +34,7 @@ var EN={
   'menschen-1':'Kelda weaves a pattern for every person. That way you recognise them anywhere. The colour belongs to the account you know each other through, and the thread in between is what it is all about.',
   'kreis-label':'Example: a circle of seventeen people, separated by account',
   'acc-val':'Valerie on X', 'acc-gx':'Enna on X', 'acc-gb':'Enna on Bluesky',
-  'kreis-hin':'Sample people and sample accounts from the design draft.',
+  'kreis-hin':'Sample people and sample accounts.',
   'menschen-2':'Kelda shows you who replies to you and who has gone quieter. And whether that is only the case with you.',
   'menschen-3':'You also see how things stand between you: who gives more, who gets more, who carries your posts further. Separately for each account, without judging.',
   'alt-menschen':'The list “Valerie on X” with Jonas, Maren and Rune. Next to Jonas it says that Jonas is quieter everywhere right now, not only with you.',
@@ -42,7 +43,7 @@ var EN={
   'schreiben-2':'One picture goes to several networks and accounts at once, adapted for each. Kelda knows what has already been where.',
   'alt-schreiben':'A text for a picture, with the options to have it written, made shorter, longer or warmer, and translated.',
   'alt-ziele':'Five targets for one post: Valerie on X, Valerie on Patreon, Enna on X, Enna on Bluesky and Enna on Instagram. Below them the button to post to all five.',
-  'netze-1':'Planned:',
+  'netze-1':'Included:',
   'netze-2':'Not all to the same depth. Where Kelda cannot send by itself, it gets everything ready and you send.',
   'plan-h':'The day as a loom.',
   'plan-1':'In the plan, every account has its own lane. What is already over is woven. What is still to come hangs on open threads. Kelda never sends late by itself and never sends twice.',
@@ -60,9 +61,9 @@ var EN={
   'nie-daten':'Your data stays on your computer, in a folder of your choice.',
   'alt-valerie':'Valerie, drawn: red hair, round glasses, red collar',
   'schluss-h':'Kelda is free. No subscription.',
-  'schluss-1':'Five languages are planned: German, English, French, Italian and Spanish. Kelda is made by Valerie, like its sister app <a href="https://valerie-4659.github.io/octarine/" rel="noopener">Octarine</a>.',
-  'schluss-2':'It is still being built. As soon as Kelda is ready, you can download it here.',
-  'fuss-1':'All pictures of the interface show a design draft with sample data. The finished app may look different.'
+  'schluss-1':'Kelda speaks five languages: German, English, French, Italian and Spanish. Kelda is made by Valerie, like its sister app <a href="https://valerie-4659.github.io/octarine/" rel="noopener">Octarine</a>.',
+  'schluss-2':'This is a beta: it is still being built, and some things are rough. The <a href="anleitung.html">guide</a> says how Kelda works and what is still missing.',
+  'fuss-1':'All pictures of the interface show sample data.'
 };
 var DE={titel:D.title, 'film-neu':'Noch einmal ansehen', 'film-los':'Film ansehen',
   'satz-wenig':'Nur eine Sache, für die ein Herz reicht.', 'satz-ruhig':'Das Wichtige führt, der Rest tritt zurück.', 'satz-alles':'Alles gleichzeitig, mit Zahlen.'};

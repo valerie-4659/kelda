@@ -6,11 +6,13 @@ Kelda is a free desktop app for Windows and Mac that holds the thread to your pe
 
 Website and film: https://valerie-4659.github.io/kelda/
 
-## Status
+## Download
 
-Kelda is being built right now. There is no download yet. It will appear under Releases in this repository.
+Kelda 0.5 Beta is out, for Mac (macOS 13 and later) and Windows (10 and 11). Get it under [Releases](https://github.com/valerie-4659/kelda/releases).
 
-## What is planned
+The builds are not signed, so both systems warn you the first time. [How to open Kelda anyway](https://valerie-4659.github.io/kelda/installieren.html#en-mac), and the [guide](https://valerie-4659.github.io/kelda/anleitung.html#en-start) to everything else.
+
+## What it does
 
 - One calm start to the day: a sentence instead of a list, with the next thing you can do
 - Every person has a woven pattern of their own, separately for each of your accounts
@@ -25,4 +27,4 @@ Kelda will never follow or unfollow by itself, and never send anything you have 
 
 Open an issue here. English and German are both fine.
 
-Kelda is made by Valerie, like its sister app [Octarine](https://valerie-4659.github.io/octarine/). This repository holds the website. All pictures of the interface show a design draft with invented sample data.
+Kelda is made by Valerie, like its sister app [Octarine](https://valerie-4659.github.io/octarine/). This repository holds the website. All pictures of the interface show invented sample data.
